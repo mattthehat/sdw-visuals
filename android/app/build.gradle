@@ -1,0 +1,21 @@
+plugins { id "com.android.application" }
+
+android {
+    namespace = "net.slowdownworld.visuals"
+    compileSdk = 36
+    defaultConfig {
+        applicationId = "net.slowdownworld.visuals"
+        minSdk = 26
+        targetSdk = 36
+        versionCode = 1
+        versionName = "1.0"
+    }
+    // the same interface and loops as the Apple app: assets/www and assets/loops
+    sourceSets { main { assets.srcDirs = ["../../shared"] } }
+    androidResources { noCompress += ["mp4", "mov"] }
+    // signed with the debug key so it can be installed straight onto your own phones
+    buildTypes { release { minifyEnabled = false; signingConfig = signingConfigs.debug } }
+    compileOptions { sourceCompatibility = JavaVersion.VERSION_17; targetCompatibility = JavaVersion.VERSION_17 }
+}
+
+dependencies { implementation "androidx.media3:media3-exoplayer:1.10.1" }

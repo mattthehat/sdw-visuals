@@ -1,0 +1,8 @@
+[
+  {"id": "logo",   "name": "Logo",                          "file": "logo.mp4",   "focus": [50, 50]},
+  {"id": "sun",    "name": "The Day Of The Unconquered Sun", "file": "sun.mp4",    "focus": [50, 42]},
+  {"id": "world",  "name": "Slow Down World",               "file": "world.mp4",  "focus": [52, 52]},
+  {"id": "stand",  "name": "The Last Stand",                "file": "stand.mp4",  "focus": [48, 40]},
+  {"id": "shield", "name": "Shield",                        "file": "shield.mp4", "focus": [50, 45]},
+  {"id": "storm",  "name": "Storm",                         "file": "storm.mp4",  "focus": [40, 55]}
+]

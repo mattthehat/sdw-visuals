@@ -1,0 +1,15 @@
+# the loops are far too big for git: see "Loops" in the README
+*.mp4
+*.mov
+*.m4v
+
+# builds
+build/
+node_modules/
+*.app
+*.apk
+android/.gradle/
+android/app/build/
+android/local.properties
+xcuserdata/
+.DS_Store
